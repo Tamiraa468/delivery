@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-primary text-dark rounded-lg font-semibold;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-secondary text-white rounded-lg font-semibold;
+  }
+
+  .btn-success {
+    @apply px-4 py-2 bg-success text-white rounded-lg font-semibold;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 bg-danger text-white rounded-lg font-semibold;
+  }
+
+  .card {
+    @apply bg-white rounded-xl p-4 shadow-sm mb-3;
+  }
+
+  .badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-success {
+    @apply badge bg-success text-white;
+  }
+
+  .badge-warning {
+    @apply badge bg-warning text-white;
+  }
+
+  .badge-danger {
+    @apply badge bg-danger text-white;
+  }
+
+  .badge-info {
+    @apply badge bg-secondary text-white;
+  }
+}
